@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis primeras tablas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px 16px;
+            text-align: left;
+        }
+        .aprobado {
+            background-color: green;
+            color: white;
+        }
+        .suspendido {
+            background-color: red;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>TABLA DE EVALUACIONES</h1>
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2"></th>
+                <th colspan="2">1ª Eval</th>
+                <th colspan="2">2ª EVal</th>
+                <th colspan="2">3ª Eval</th>
+            </tr>
+            <tr>
+                <th class="aprobado">Aprobados</th>
+                <th class="suspendido">Suspendidos</th>
+                <th class="aprobado">Aprobados</th>
+                <th class="suspendido">Suspendidos</th>
+                <th class="aprobado">Aprobados</th>
+                <th class="suspendido">Suspendidos</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Informática</td>
+                <td>20</td>
+                <td>2</td>
+                <td>19</td>
+                <td>3</td>
+                <td>22</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Matemáticas</td>
+                <td>10</td>
+                <td>12</td>
+                <td>15</td>
+                <td>7</td>
+                <td>12</td>
+                <td>10</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
